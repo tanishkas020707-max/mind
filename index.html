@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🌿 MindEase - Your Mental Wellness Companion</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(120deg, #a8edea, #fed6e3);
+      color: #333;
+      text-align: center;
+    }
+
+    header {
+      background: white;
+      padding: 20px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 0 0 20px 20px;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 5px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: #fff;
+      padding: 10px;
+      border-bottom: 2px solid #eee;
+    }
+
+    .tablink {
+      background: linear-gradient(90deg, #6a11cb, #2575fc);
+      color: white;
+      border: none;
+      margin: 5px;
+      padding: 10px 18px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .tablink:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(37, 117, 252, 0.5);
+    }
+
+    .tabcontent {
+      display: none;
+      padding: 20px;
+      animation: fadeIn 0.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      background: #fff;
+      margin: 10px auto;
+      width: 90%;
+      max-width: 500px;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 8px;
+      outline: none;
+    }
+
+    button {
+      background: linear-gradient(90deg, #ff9966, #ff5e62);
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      border-radius: 20px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px rgba(255, 94, 98, 0.5);
+    }
+
+    iframe {
+      border: none;
+      border-radius: 10px;
+      width: 300px;
+      height: 180px;
+      margin: 10px;
+    }
+
+    footer {
+      background: white;
+      padding: 15px;
+      font-size: 14px;
+      color: #555;
+      border-top: 1px solid #eee;
+      margin-top: 20px;
+    }
+
+    #insightBox {
+      background: #f0f8ff;
+      padding: 15px;
+      border-radius: 15px;
+      font-weight: 500;
+      margin: 15px auto;
+      width: 85%;
+      max-width: 500px;
+    }
+
+    textarea {
+      width: 90%;
+      max-width: 500px;
+      height: 100px;
+      border-radius: 10px;
+      padding: 10px;
+      font-family: inherit;
+      border: 1px solid #ccc;
+    }
+
+    #journalList {
+      margin-top: 10px;
+    }
+
+    .entry {
+      background: white;
+      padding: 10px;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1 class="mind">🌿 MindEase</h1>
+    <p>Your space for calm, positivity, and self-growth.</p>
+  </header>
+
+  <nav>
+    <button class="tablink" onclick="openTab('songs')">🎵 Vibe Out</button>
+    <button class="tablink" onclick="openTab('videos')">📺 Short Films</button>
+    <button class="tablink" onclick="openTab('articles')">📰 Articles</button>
+    <button class="tablink" onclick="openTab('meditation')">🧘 Meditation</button>
+    <button class="tablink" onclick="openTab('journal')">📝 Journal</button>
+    <button class="tablink" onclick="openTab('analysis')">📈 Analytics</button>
+  </nav>
+
+  <!-- SONGS SECTION -->
+  <section id="songs" class="tabcontent">
+    <h2>🎧 Cheerful Songs</h2>
+    <p>Listen and lift your mood!</p>
+
+    <ul>
+      <li>Happy Vibes
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mp3">
+        </audio>
+      </li>
+      <li>Good Energy
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mp3">
+        </audio>
+      </li>
+      <li>Calm Breeze
+        <audio controls>
+          <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mp3">
+        </audio>
+      </li>
+    </ul>
+  </section>
+
+  <!-- VIDEOS SECTION -->
+  <section id="videos" class="tabcontent">
+    <h2>🎬 Feel-Good Films</h2>
+    <iframe src="1.mp4" allowfullscreen></iframe>
+    <iframe src="5.mp4" allowfullscreen></iframe>
+    <iframe src="3.mp4" allowfullscreen></iframe>
+    <iframe src="4.mp4" allowfullscreen></iframe>
+  </section>
+
+  <!-- ARTICLES SECTION -->
+  <section id="articles" class="tabcontent">
+    <h2>💬 Read & Reflect</h2>
+    <p><strong>“You can’t control the waves, but you can learn to surf.”</strong> — Jon Kabat-Zinn</p>
+    <p>Explore articles about balance, focus, and emotional strength.</p>
+  </section>
+
+  <!-- MEDITATION SECTION -->
+  <section id="meditation" class="tabcontent">
+    <h2>🧘 Quick Calm</h2>
+    <p>Try this 5-minute mindful breathing:</p>
+    <button onclick="startTimer(300)">Start 5 Min Timer</button>
+    <p id="timerDisplay"></p>
+  </section>
+
+  <!-- JOURNAL SECTION -->
+  <section id="journal" class="tabcontent">
+    <h2>📝 Your Journal</h2>
+    <textarea id="journalInput" placeholder="Write about your day..."></textarea><br>
+    <button onclick="saveJournal()">Save Entry</button>
+    <div id="journalList"></div>
+  </section>
+
+  <!-- ANALYSIS SECTION -->
+  <section id="analysis" class="tabcontent">
+    <h2>📈 Mood Insights</h2>
+    <canvas id="moodChart"></canvas>
+    <div id="insightBox"></div>
+  </section>
+
+  <footer>
+    <p>Made with 💙 for mental wellness | © 2025 MindEase</p>
+  </footer>
+
+  <script>
+    // Tab switching
+    function openTab(tabName) {
+      let contents = document.getElementsByClassName("tabcontent");
+      for (let i = 0; i < contents.length; i++) contents[i].style.display = "none";
+      document.getElementById(tabName).style.display = "block";
+    }
+    openTab("songs");
+
+    // Meditation Timer
+    function startTimer(seconds) {
+      let display = document.getElementById("timerDisplay");
+      let timeLeft = seconds;
+      display.textContent = `⏳ ${Math.floor(timeLeft / 60)}:${timeLeft % 60 < 10 ? "0" : ""}${timeLeft % 60}`;
+      const countdown = setInterval(() => {
+        timeLeft--;
+        display.textContent = `⏳ ${Math.floor(timeLeft / 60)}:${timeLeft % 60 < 10 ? "0" : ""}${timeLeft % 60}`;
+        if (timeLeft <= 0) {
+          clearInterval(countdown);
+          display.textContent = "✅ Time's up! Great job staying mindful!";
+        }
+      }, 1000);
+    }
+
+    // Journal save/load
+    function saveJournal() {
+      const input = document.getElementById("journalInput").value.trim();
+      if (input === "") return alert("Please write something first!");
+      const list = document.getElementById("journalList");
+      const entry = document.createElement("div");
+      entry.classList.add("entry");
+      entry.innerText = input + " — " + new Date().toLocaleString();
+      list.prepend(entry);
+      localStorage.setItem("journalEntries", list.innerHTML);
+      document.getElementById("journalInput").value = "";
+    }
+
+    window.onload = function () {
+      const list = document.getElementById("journalList");
+      list.innerHTML = localStorage.getItem("journalEntries") || "";
+    };
+
+    // Mood chart
+    const ctx = document.getElementById("moodChart");
+    new Chart(ctx, {
+      type: "line",
+      data: {
+        labels: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+        datasets: [{
+          label: "Mood Level (1–10)",
+          data: [6, 7, 8, 6, 9, 7, 8],
+          borderColor: "#6a11cb",
+          backgroundColor: "rgba(106,17,203,0.2)",
+          fill: true,
+          tension: 0.3
+        }]
+      },
+      options: {
+        scales: { y: { min: 0, max: 10 } }
+      }
+    });
+
+    document.getElementById("insightBox").innerHTML =
+      "💡 Average mood: <b>7.3/10</b><br>Keep your positivity going strong 🌻";
+  </script>
+</body>
+</html>
